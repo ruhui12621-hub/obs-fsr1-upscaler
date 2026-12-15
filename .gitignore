@@ -1,0 +1,8 @@
+/sdk/
+*.obj
+*.lib
+*.exp
+*.def
+*.dll
+*.exe
+obsconfig.h
